@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="100%" alt="Hero terminal">
+  <defs>
+    <filter id="sh" x="-3%" y="-3%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3d4a"/>
+      <stop offset="100%" stop-color="#2a2d3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Window -->
+  <rect x="12" y="12" width="736" height="496" rx="14" fill="#1a1b26" filter="url(#sh)"/>
+  <rect x="12" y="12" width="736" height="40" rx="14" fill="url(#tb)"/>
+  <rect x="12" y="38" width="736" height="14" fill="#2a2d3a"/>
+
+  <!-- Traffic lights -->
+  <circle cx="42" cy="32" r="7.5" fill="#ff5f57"/>
+  <circle cx="66" cy="32" r="7.5" fill="#ffbd2e"/>
+  <circle cx="90" cy="32" r="7.5" fill="#28c840"/>
+
+  <!-- Title -->
+  <text x="380" y="37" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#787c99" text-anchor="middle">sgy@stanly — zsh</text>
+
+  <!-- Accent line under title bar -->
+  <rect x="12" y="52" width="736" height="2" fill="url(#accent)" opacity="0.6"/>
+
+  <!-- === Terminal commands === -->
+  <!-- whoami -->
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
+    <tspan x="32" y="84" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> whoami</tspan>
+  </text>
+  <text x="32" y="106" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#e0af68">StanlySGY</text>
+
+  <!-- cat role -->
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
+    <tspan x="32" y="138" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> cat role.txt</tspan>
+  </text>
+  <text x="32" y="160" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#bb9af7">Vibe Coder · Ship Fast · Break Things · Vibe-Fix</text>
+
+  <!-- ls projects -->
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
+    <tspan x="32" y="192" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> ls ~/projects --color</tspan>
+  </text>
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
+    <tspan x="32" y="214" fill="#f7768e">ComposeOps</tspan><tspan fill="#565f89">  </tspan>
+    <tspan fill="#7aa2f7">FOSS-Atlas</tspan><tspan fill="#565f89">  </tspan>
+    <tspan fill="#e0af68">MediaFlow</tspan><tspan fill="#565f89">  </tspan>
+    <tspan fill="#9ece6a">axonhub</tspan>
+  </text>
+
+  <!-- echo status -->
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
+    <tspan x="32" y="246" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> echo $STATUS</tspan>
+  </text>
+  <text x="32" y="268" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#28c840">online — building things that probably shouldn't work but do ⚡</text>
+
+  <!-- Separator -->
+  <line x1="32" y1="290" x2="728" y2="290" stroke="#2a2d3a" stroke-width="1"/>
+
+  <!-- === About section (prose) === -->
+  <text x="32" y="316" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#565f89">// about</text>
+  <text font-family="-apple-system,'Segoe UI',Helvetica,sans-serif" font-size="14" fill="#a9b1d6">
+    <tspan x="32" y="340">I don't write boring boilerplate — I </tspan>
+    <tspan font-style="italic" fill="#c0caf5">direct</tspan>
+    <tspan> AI to write it.</tspan>
+    <tspan x="32" y="362">Idea → working thing on screen. Same-day builds, zero boredom.</tspan>
+  </text>
+
+  <!-- === Info cards 2x2 === -->
+  <!-- Card 1 -->
+  <rect x="32" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+  <text x="48" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#f7768e">🧪 prototyping</text>
+  <text x="48" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">AI gateways · media pipelines · itch-scratchers</text>
+
+  <!-- Card 2 -->
+  <rect x="388" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+  <text x="404" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#ff9e64">⚡ workflow</text>
+  <text x="404" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">prompt → ship → break → vibe-fix → repeat</text>
+
+  <!-- Card 3 -->
+  <rect x="32" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+  <text x="48" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#7aa2f7">💬 ask me about</text>
+  <text x="48" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">"how did you build this in one night?"</text>
+
+  <!-- Card 4 -->
+  <rect x="388" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+  <text x="404" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#9ece6a">📫 reach me</text>
+  <text x="404" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">zhiduoxing18@163.com</text>
+
+  <!-- Blinking cursor at bottom prompt -->
+  <rect x="32" y="498" width="9" height="0" fill="none"/>
+</svg>
