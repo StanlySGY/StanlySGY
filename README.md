@@ -1,138 +1,120 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b26&height=220&section=header&text=StanlySGY&fontSize=70&animation=fadeIn&fontAlignY=35" alt="StanlySGY banner" />
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=7aa2f7&center=true&vCenter=true&width=500&lines=AI+Gateway+Explorer;Model+Scheduling+Architect;Full-Stack+Developer;Vibe+Coding+Enthusiast" alt="Typing SVG" />
-  </a>
+
+# StanlySGY
+
+**Vibe Coder · I turn "what if…" into shipping code, fast**
+
+[![Followers](https://img.shields.io/github/followers/StanlySGY?style=for-the-badge&color=7aa2f7&labelColor=1a1b26&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=followers)
+[![Stars](https://img.shields.io/github/stars/StanlySGY?style=for-the-badge&color=f7768e&labelColor=1a1b26&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=9ece6a&labelColor=1a1b26&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FStanlySGY&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=StanlySGY&style=for-the-badge&color=bb9af7&label=PROFILE%20VIEWS)
+
 </div>
 
-<br />
-
-## 🚀 About Me
-
-I am an AI enthusiast & Full-stack developer building highly practical tools around **AI API Gateways**, **intelligent model scheduling**, and **developer productivity**.
-
-- 🔭 **Currently exploring:** Next-generation AI router and high-performance proxies.
-- 💬 **Ask me about:** API translation, model scaling, and performance optimization.
-
-<!-- 优雅的 Shields.io 胶囊徽章 -->
-<p align="left">
-  <a href="mailto:zhiduoxing18@163.com">
-    <img src="https://img.shields.io/badge/Email-zhiduoxing18%40163.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/StanlySGY">
-    <img src="https://img.shields.io/github/followers/StanlySGY?label=Followers&style=flat-square&color=7aa2f7" alt="Followers" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=Vibe+Coder+%F0%9F%8E%B8;I+ship+ideas+with+AI%2C+fast;Too+many+side+projects%2C+so+little+time;Ask+me+%22how+did+you+build+this%3F%22" alt="Typing headline: Vibe Coder, ships ideas with AI fast, too many side projects" />
   </a>
 </p>
 
-<!-- 📟 实时黑客终端启动动画 -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/terminal.svg" width="90%" alt="AxonHub daemon terminal boot animation" />
-</p>
+---
+
+## 🎮 About Me
+
+I'm a **vibe coder** — I don't write boring boilerplate, I *direct* AI to write it. Idea in my head → working thing on screen, with barely anything in between. If I get curious about something, I build it same-day. Most of these repos started as a *"huh, wonder if this works…"*.
+
+- 🧪 **Always prototyping:** AI gateways, media pipelines, random tools that scratch an itch
+- ⚡ **My workflow:** prompt → ship → break → vibe-fix → repeat
+- 💬 **Ask me about:** "how did you build this in one night?"
+- 📫 **Reach me:** zhiduoxing18@163.com
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/glowing-divider.svg" width="100%" alt="glowing divider" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-## 🛠️ Capabilities & Tech Stack
+---
 
-<!-- 💫 无缝滚动技术栈大牌 (炫酷爆点) -->
+## 🛸 Things I vibed into existence
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/StanlySGY/ComposeOps"><b>🚀 ComposeOps</b></a><br/>
+      <img src="https://img.shields.io/github/stars/StanlySGY/ComposeOps?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
+      <img src="https://img.shields.io/github/forks/StanlySGY/ComposeOps?style=flat-square&color=7aa2f7&labelColor=1a1b26" alt="forks" />
+      <img src="https://img.shields.io/badge/JS-3178C6?style=flat-square&labelColor=1a1b26" alt="JavaScript" />
+      <br/><br/>
+      Server &amp; service orchestration dashboard — manage every service on your machines from one panel.
+      <br/><i>(started as "can AI just manage my servers for me?")</i>
+      <br/><br/>
+      <a href="https://github.com/StanlySGY/ComposeOps">Code</a> ·
+      <a href="https://stanlysgy.github.io/ComposeOps/">Live demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/StanlySGY/FOSS-Atlas"><b>🧭 FOSS-Atlas</b></a><br/>
+      <img src="https://img.shields.io/github/stars/StanlySGY/FOSS-Atlas?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&labelColor=1a1b26&logoColor=white" alt="JavaScript" />
+      <br/><br/>
+      Navigation × Wiki × knowledge graph — a one-stop atlas of 165 free &amp; open-source resources.
+      <br/><i>(what happens when you let an agent loose on your GitHub)</i>
+      <br/><br/>
+      <a href="https://github.com/StanlySGY/FOSS-Atlas">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/StanlySGY/MediaFlow"><b>🎧 MediaFlow</b></a><br/>
+      <img src="https://img.shields.io/github/stars/StanlySGY/MediaFlow?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=1a1b26" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&labelColor=1a1b26" alt="FastAPI" />
+      <br/><br/>
+      Long-audio splitting + streaming ASR + lossless A/V merge. FastAPI + FFmpeg with a built-in web console.
+      <br/><i>(because transcription is annoying and I wanted it done in one shot)</i>
+      <br/><br/>
+      <a href="https://github.com/StanlySGY/MediaFlow">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/StanlySGY/axonhub"><b>🔑 axonhub</b></a><br/>
+      <img src="https://img.shields.io/github/stars/StanlySGY/axonhub?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
+      <br/><br/>
+      One unified API for all your models — OpenAI / Anthropic / Gemini compatible.
+      <br/><i>(built because switching between model APIs was killing my vibe)</i>
+      <br/><br/>
+      <a href="https://github.com/StanlySGY/axonhub">Code</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/tech-marquee.svg" width="100%" alt="Seamless Scrolling Tech Stack" />
+  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/profile-3d-contrib/profile-night-view.svg" width="88%" alt="3D contribution city" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/glowing-divider.svg" width="100%" alt="glowing divider" />
-</p>
-
-## 📊 Developer Metrics
-
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <!-- 三卡并列，火力全开 (支持移动端自适应折行) -->
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=StanlySGY&show_icons=true&theme=tokyonight&rank_icon=github&border_radius=10&hide_border=true&count_private=true&include_all_commits=true" height="195" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=StanlySGY&theme=tokyonight&hide_border=true&border_radius=10" height="195" alt="GitHub Streak Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=StanlySGY&layout=compact&theme=tokyonight&border_radius=10&hide_border=true&langs_count=6" height="195" alt="Top Langs" />
-</p>
-
-<!-- 霓虹波动贡献曲线图 -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=StanlySGY&theme=tokyonight" width="100%" alt="GitHub Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/glowing-divider.svg" width="100%" alt="glowing divider" />
-</p>
-
-## 🪐 3D Contribution City
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/profile-3d-contrib/profile-green.svg" />
-    <img alt="github 3d contribution" src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/profile-3d-contrib/profile-green.svg" width="85%" />
-  </picture>
-</p>
-
-<!-- 贪吃蛇贡献网格动画 (自适应主题配色) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/github-contribution-grid-snake.svg" width="85%" />
+    <img alt="Contribution snake eating your contribution graph" src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/output/github-contribution-grid-snake.svg" width="88%" />
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/glowing-divider.svg" width="100%" alt="glowing divider" />
-</p>
-
-## 🌟 Open-Source Showcases
-
 <div align="center">
-  <table border="0" cellpadding="5">
-    <tr>
-      <!-- 第一排卡片 -->
-      <td>
-        <a href="https://github.com/StanlySGY/axonhub">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=StanlySGY&repo=axonhub&theme=tokyonight&border_radius=10&hide_border=true" alt="axonhub card" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/StanlySGY/grok2api_new">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=StanlySGY&repo=grok2api_new&theme=tokyonight&border_radius=10&hide_border=true" alt="grok2api_new card" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <!-- 第一排说明 -->
-      <td align="left">🔑 <i>High-performance multi-model routing & dispatch center.</i></td>
-      <td align="left">⚡️ <i>Seamless API converter designed for next-gen Grok models.</i></td>
-    </tr>
-    <tr height="10px"></tr>
-    <tr>
-      <!-- 第二排卡片 -->
-      <td>
-        <a href="https://github.com/StanlySGY/gemini-business2api">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=StanlySGY&repo=gemini-business2api&theme=tokyonight&border_radius=10&hide_border=true" alt="gemini-business2api card" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/StanlySGY/Codex-Manager">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=StanlySGY&repo=Codex-Manager&theme=tokyonight&border_radius=10&hide_border=true" alt="Codex-Manager card" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <!-- 第二排说明 -->
-      <td align="left">📈 <i>Enterprise-grade API channel adaptor for Gemini Business.</i></td>
-      <td align="left">🛡️ <i>Intelligent workspace supervisor and model dispatcher.</i></td>
-    </tr>
-  </table>
+  <img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/glowing-divider.svg" width="100%" alt="divider" />
 </div>
 
-<br />
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=StanlySGY&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views" />
+  <i>Vibing my way through too many ideas and very little sleep. 🎧⚡</i>
 </p>
