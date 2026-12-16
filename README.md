@@ -4,9 +4,9 @@
 
 **Vibe Coder · I turn "what if…" into shipping code, fast**
 
-[![Followers](https://img.shields.io/github/followers/StanlySGY?style=for-the-badge&color=7aa2f7&labelColor=1a1b26&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=followers)
-[![Stars](https://img.shields.io/github/stars/StanlySGY?style=for-the-badge&color=f7768e&labelColor=1a1b26&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
-[![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=9ece6a&labelColor=1a1b26&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FStanlySGY&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
+ [![Followers](https://img.shields.io/github/followers/StanlySGY?style=for-the-badge&color=7aa2f7&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=followers)
+ [![Stars](https://img.shields.io/github/stars/StanlySGY?style=for-the-badge&color=f7768e&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
+ [![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=9ece6a&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FStanlySGY&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
 ![Profile views](https://komarev.com/ghpvc/?username=StanlySGY&style=for-the-badge&color=bb9af7&label=PROFILE%20VIEWS)
 
 </div>
@@ -51,9 +51,9 @@ I'm a **vibe coder** — I don't write boring boilerplate, I *direct* AI to writ
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/StanlySGY/ComposeOps"><b>🚀 ComposeOps</b></a><br/>
-      <img src="https://img.shields.io/github/stars/StanlySGY/ComposeOps?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
-      <img src="https://img.shields.io/github/forks/StanlySGY/ComposeOps?style=flat-square&color=7aa2f7&labelColor=1a1b26" alt="forks" />
-      <img src="https://img.shields.io/badge/JS-3178C6?style=flat-square&labelColor=1a1b26" alt="JavaScript" />
+       <img src="https://img.shields.io/github/stars/StanlySGY/ComposeOps?style=flat-square&color=f7768e" alt="stars" />
+       <img src="https://img.shields.io/github/forks/StanlySGY/ComposeOps?style=flat-square&color=7aa2f7" alt="forks" />
+       <img src="https://img.shields.io/badge/JS-3178C6?style=flat-square" alt="JavaScript" />
       <br/><br/>
       Server &amp; service orchestration dashboard — manage every service on your machines from one panel.
       <br/><i>(started as "can AI just manage my servers for me?")</i>
@@ -63,8 +63,8 @@ I'm a **vibe coder** — I don't write boring boilerplate, I *direct* AI to writ
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/StanlySGY/FOSS-Atlas"><b>🧭 FOSS-Atlas</b></a><br/>
-      <img src="https://img.shields.io/github/stars/StanlySGY/FOSS-Atlas?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&labelColor=1a1b26&logoColor=white" alt="JavaScript" />
+       <img src="https://img.shields.io/github/stars/StanlySGY/FOSS-Atlas?style=flat-square&color=f7768e" alt="stars" />
+       <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logoColor=white" alt="JavaScript" />
       <br/><br/>
       Navigation × Wiki × knowledge graph — a one-stop atlas of 165 free &amp; open-source resources.
       <br/><i>(what happens when you let an agent loose on your GitHub)</i>
@@ -75,9 +75,9 @@ I'm a **vibe coder** — I don't write boring boilerplate, I *direct* AI to writ
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/StanlySGY/MediaFlow"><b>🎧 MediaFlow</b></a><br/>
-      <img src="https://img.shields.io/github/stars/StanlySGY/MediaFlow?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=1a1b26" alt="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&labelColor=1a1b26" alt="FastAPI" />
+       <img src="https://img.shields.io/github/stars/StanlySGY/MediaFlow?style=flat-square&color=f7768e" alt="stars" />
+       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" />
+       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" alt="FastAPI" />
       <br/><br/>
       Long-audio splitting + streaming ASR + lossless A/V merge. FastAPI + FFmpeg with a built-in web console.
       <br/><i>(because transcription is annoying and I wanted it done in one shot)</i>
@@ -86,7 +86,7 @@ I'm a **vibe coder** — I don't write boring boilerplate, I *direct* AI to writ
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/StanlySGY/axonhub"><b>🔑 axonhub</b></a><br/>
-      <img src="https://img.shields.io/github/stars/StanlySGY/axonhub?style=flat-square&color=f7768e&labelColor=1a1b26" alt="stars" />
+       <img src="https://img.shields.io/github/stars/StanlySGY/axonhub?style=flat-square&color=f7768e" alt="stars" />
       <br/><br/>
       One unified API for all your models — OpenAI / Anthropic / Gemini compatible.
       <br/><i>(built because switching between model APIs was killing my vibe)</i>
