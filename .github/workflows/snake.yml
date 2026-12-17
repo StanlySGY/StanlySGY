@@ -2,12 +2,20 @@ name: Generate Profile Summary Assets
 
 on:
   schedule:
-    # 每 12 小时自动运行一次
-    - cron: "0 */12 * * *"
+    # 每天 UTC 4:00 运行一次（北京时间中午12点）
+    - cron: "0 4 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - 'gen-contrib-real.py'
+      - 'update-stars.py'
+      - '.github/workflows/snake.yml'
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
 
 jobs:
   generate:
