@@ -100,7 +100,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:zhiduoxing18@163.com"><img src="https://img.shields.io/badge/Email-zhiduoxing18%40163.com-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/StanlySGY?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" /></a>
-  <a href="https://stanlysgy.github.io/ComposeOps/"><img src="https://img.shields.io/badge/Try_Live_Demo-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a>
+  <a href="mailto:zhiduoxing18@163.com"><img src="https://img.shields.io/badge/Email-Me-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/StanlySGY?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" /></a>
+  <a href="https://stanlysgy.github.io/ComposeOps/"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Demo" /></a>
 </p>
