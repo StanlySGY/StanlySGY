@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" width="100%">
+  <defs>
+    <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/></filter>
+  </defs>
+  <style>
+    .badge{opacity:0;animation:popIn .4s ease-out forwards}
+    @keyframes popIn{from{opacity:0;transform:scale(0)}70%{transform:scale(1.08)}to{opacity:1;transform:scale(1)}}
+    .b0{animation-delay:.05s}.b1{animation-delay:.13s}.b2{animation-delay:.21s}.b3{animation-delay:.29s}
+    .b4{animation-delay:.37s}.b5{animation-delay:.45s}.b6{animation-delay:.53s}.b7{animation-delay:.61s}
+    .b8{animation-delay:.69s}.b9{animation-delay:.77s}.b10{animation-delay:.85s}.b11{animation-delay:.93s}
+    .b12{animation-delay:1.01s}.b13{animation-delay:1.09s}
+    .badge:hover{filter:brightness(1.2);cursor:pointer}
+    @media(prefers-reduced-motion:reduce){.badge{animation:none!important;opacity:1!important}}
+  </style>
+
+  <!-- Panel background -->
+  <rect x="4" y="4" width="752" height="172" rx="12" fill="#1a1b26" filter="url(#sh)"/>
+  <rect x="4" y="4" width="752" height="172" rx="12" fill="none" stroke="#2a2d3a" stroke-width="1"/>
+
+  <!-- Title -->
+  <text font-family="'SF Mono','Fira Code',monospace" font-size="13">
+    <tspan x="24" y="30" fill="#7aa2f7">$</tspan><tspan fill="#c0caf5"> cat stack.txt</tspan>
+  </text>
+
+  <!-- Row 1: 8 badges -->
+  <!-- Python -->
+  <g class="badge b0"><rect x="24" y="44" width="82" height="30" rx="6" fill="#3776AB"/><text x="36" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Python</text></g>
+  <!-- JavaScript -->
+  <g class="badge b1"><rect x="114" y="44" width="82" height="30" rx="6" fill="#F7DF1E"/><text x="122" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#000" font-weight="bold">JavaScript</text></g>
+  <!-- TypeScript -->
+  <g class="badge b2"><rect x="204" y="44" width="82" height="30" rx="6" fill="#3178C6"/><text x="214" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">TypeScript</text></g>
+  <!-- Vue.js -->
+  <g class="badge b3"><rect x="294" y="44" width="72" height="30" rx="6" fill="#4FC08D"/><text x="306" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Vue.js</text></g>
+  <!-- FastAPI -->
+  <g class="badge b4"><rect x="374" y="44" width="72" height="30" rx="6" fill="#009688"/><text x="382" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">FastAPI</text></g>
+  <!-- FFmpeg -->
+  <g class="badge b5"><rect x="454" y="44" width="72" height="30" rx="6" fill="#007808"/><text x="462" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">FFmpeg</text></g>
+  <!-- Docker -->
+  <g class="badge b6"><rect x="534" y="44" width="72" height="30" rx="6" fill="#2496ED"/><text x="544" y="64" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Docker</text></g>
+  <!-- PostgreSQL -->
+  <g class="badge b7"><rect x="614" y="44" width="82" height="30" rx="6" fill="#4169E1"/><text x="622" y="64" font-family="'SF Mono',monospace" font-size="10" fill="#fff" font-weight="bold">PostgreSQL</text></g>
+
+  <!-- Row 2: 6 badges -->
+  <!-- Git -->
+  <g class="badge b8"><rect x="24" y="84" width="62" height="30" rx="6" fill="#F05032"/><text x="36" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Git</text></g>
+  <!-- Node.js -->
+  <g class="badge b9"><rect x="94" y="84" width="72" height="30" rx="6" fill="#339933"/><text x="102" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Node.js</text></g>
+  <!-- Redis -->
+  <g class="badge b10"><rect x="174" y="84" width="62" height="30" rx="6" fill="#DC382D"/><text x="184" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Redis</text></g>
+  <!-- Nginx -->
+  <g class="badge b11"><rect x="244" y="84" width="62" height="30" rx="6" fill="#009639"/><text x="252" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">Nginx</text></g>
+  <!-- Linux -->
+  <g class="badge b12"><rect x="314" y="84" width="62" height="30" rx="6" fill="#FCC624"/><text x="322" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#000" font-weight="bold">Linux</text></g>
+  <!-- WSL2 -->
+  <g class="badge b13"><rect x="384" y="84" width="62" height="30" rx="6" fill="#0a97b0"/><text x="392" y="104" font-family="'SF Mono',monospace" font-size="11" fill="#fff" font-weight="bold">WSL2</text></g>
+
+  <!-- Decorative bottom line -->
+  <line x1="24" y1="130" x2="736" y2="130" stroke="#2a2d3a" stroke-width="1"/>
+  <text x="24" y="150" font-family="'SF Mono',monospace" font-size="11" fill="#565f89">// and whatever else I'm breaking that week 🛠️</text>
+
+  <!-- Blinking cursor -->
+  <rect x="24" y="158" width="8" height="12" fill="#c0caf5" rx="1">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
