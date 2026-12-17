@@ -25,10 +25,7 @@
     <text x="50" y="36" font-family="-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="bold" fill="#bb9af7">axonhub</text>
 
     <text x="260" y="36" font-family="'SF Mono',monospace" font-size="13" fill="#e0af68">★</text>
-    <g font-family="'SF Mono',monospace" font-size="13" fill="#c0caf5">
-      <text x="276" y="36" opacity="0">0<set attributeName="opacity" to="1" begin="1.15s" dur="0.1s"/></text>
-      <text x="276" y="36" opacity="0">1<set attributeName="opacity" to="1" begin="1.25s" fill="freeze"/></text>
-    </g>
+    <text x="256" y="36" font-family="'SF Mono',monospace" font-size="13" fill="#c0caf5">1</text>
 
     <text font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#a9b1d6">
       <tspan x="20" y="80">One unified API for all your models —</tspan>
