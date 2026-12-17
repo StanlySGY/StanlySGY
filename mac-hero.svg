@@ -7,28 +7,59 @@
       <stop offset="0%" stop-color="#3a3d4a"/>
       <stop offset="100%" stop-color="#2a2d3a"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accent" x1="0" y1="0" x2="2" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#7aa2f7"/>
-      <stop offset="50%" stop-color="#bb9af7"/>
-      <stop offset="100%" stop-color="#f7768e"/>
+      <stop offset="33%" stop-color="#bb9af7"/>
+      <stop offset="66%" stop-color="#f7768e"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-760 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
+    <!-- Glow filters for hover -->
+    <filter id="glow-red"><feGaussianBlur stdDeviation="3" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow-yellow"><feGaussianBlur stdDeviation="3" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow-green"><feGaussianBlur stdDeviation="3" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
+
+  <style>
+    /* Traffic light hover */
+    .dot { transition: transform 0.2s ease, filter 0.2s ease; transform-origin: center; }
+    .dot:hover { transform: scale(1.3); }
+    #dot-r:hover { filter: url(#glow-red); }
+    #dot-y:hover { filter: url(#glow-yellow); }
+    #dot-g:hover { filter: url(#glow-green); }
+
+    /* Project links */
+    .proj { cursor: pointer; transition: opacity 0.2s; }
+    .proj:hover { opacity: 0.7; text-decoration: underline; }
+
+    /* Info cards hover */
+    .card-bg { transition: stroke 0.3s ease, stroke-width 0.3s ease; }
+    .card-group:hover .card-bg { stroke: #7aa2f7; stroke-width: 1.5; }
+
+    /* Status pulse */
+    .status-text { animation: pulse 2.5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.6; } }
+
+    /* Cursor blink */
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
 
   <!-- Window -->
   <rect x="12" y="12" width="736" height="496" rx="14" fill="#1a1b26" filter="url(#sh)"/>
   <rect x="12" y="12" width="736" height="40" rx="14" fill="url(#tb)"/>
   <rect x="12" y="38" width="736" height="14" fill="#2a2d3a"/>
 
-  <!-- Traffic lights -->
-  <circle cx="42" cy="32" r="7.5" fill="#ff5f57"/>
-  <circle cx="66" cy="32" r="7.5" fill="#ffbd2e"/>
-  <circle cx="90" cy="32" r="7.5" fill="#28c840"/>
+  <!-- Traffic lights (interactive) -->
+  <circle id="dot-r" class="dot" cx="42" cy="32" r="7.5" fill="#ff5f57"/>
+  <circle id="dot-y" class="dot" cx="66" cy="32" r="7.5" fill="#ffbd2e"/>
+  <circle id="dot-g" class="dot" cx="90" cy="32" r="7.5" fill="#28c840"/>
 
   <!-- Title -->
   <text x="380" y="37" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#787c99" text-anchor="middle">sgy@stanly — zsh</text>
 
-  <!-- Accent line under title bar -->
-  <rect x="12" y="52" width="736" height="2" fill="url(#accent)" opacity="0.6"/>
+  <!-- Animated accent line -->
+  <rect x="12" y="52" width="736" height="2" fill="url(#accent)" opacity="0.7"/>
 
   <!-- === Terminal commands === -->
   <!-- whoami -->
@@ -43,27 +74,24 @@
   </text>
   <text x="32" y="160" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#bb9af7">Vibe Coder · Ship Fast · Break Things · Vibe-Fix</text>
 
-  <!-- ls projects -->
+  <!-- ls projects (clickable) -->
   <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
     <tspan x="32" y="192" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> ls ~/projects --color</tspan>
   </text>
   <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
-    <tspan x="32" y="214" fill="#f7768e">ComposeOps</tspan><tspan fill="#565f89">  </tspan>
-    <tspan fill="#7aa2f7">FOSS-Atlas</tspan><tspan fill="#565f89">  </tspan>
-    <tspan fill="#e0af68">MediaFlow</tspan><tspan fill="#565f89">  </tspan>
-    <tspan fill="#9ece6a">axonhub</tspan>
+    <tspan x="32" y="214"><a href="https://github.com/StanlySGY/ComposeOps" class="proj"><tspan fill="#f7768e">ComposeOps</tspan></a><tspan fill="#565f89">  </tspan><a href="https://github.com/StanlySGY/FOSS-Atlas" class="proj"><tspan fill="#7aa2f7">FOSS-Atlas</tspan></a><tspan fill="#565f89">  </tspan><a href="https://github.com/StanlySGY/MediaFlow" class="proj"><tspan fill="#e0af68">MediaFlow</tspan></a><tspan fill="#565f89">  </tspan><a href="https://github.com/StanlySGY/axonhub" class="proj"><tspan fill="#9ece6a">axonhub</tspan></a></tspan>
   </text>
 
-  <!-- echo status -->
+  <!-- echo status (pulsing) -->
   <text font-family="'SF Mono','Fira Code',monospace" font-size="14">
     <tspan x="32" y="246" fill="#7aa2f7">➜</tspan><tspan fill="#9ece6a"> ~</tspan><tspan fill="#c0caf5"> echo $STATUS</tspan>
   </text>
-  <text x="32" y="268" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#28c840">online — building things that probably shouldn't work but do ⚡</text>
+  <text class="status-text" x="32" y="268" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#28c840">online — building things that probably shouldn't work but do ⚡</text>
 
   <!-- Separator -->
   <line x1="32" y1="290" x2="728" y2="290" stroke="#2a2d3a" stroke-width="1"/>
 
-  <!-- === About section (prose) === -->
+  <!-- === About section === -->
   <text x="32" y="316" font-family="'SF Mono','Fira Code',monospace" font-size="12" fill="#565f89">// about</text>
   <text font-family="-apple-system,'Segoe UI',Helvetica,sans-serif" font-size="14" fill="#a9b1d6">
     <tspan x="32" y="340">I don't write boring boilerplate — I </tspan>
@@ -72,27 +100,35 @@
     <tspan x="32" y="362">Idea → working thing on screen. Same-day builds, zero boredom.</tspan>
   </text>
 
-  <!-- === Info cards 2x2 === -->
-  <!-- Card 1 -->
-  <rect x="32" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
-  <text x="48" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#f7768e">🧪 prototyping</text>
-  <text x="48" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">AI gateways · media pipelines · itch-scratchers</text>
+  <!-- === Info cards 2x2 (hover glow) === -->
+  <!-- Card 1: prototyping -->
+  <g class="card-group">
+    <rect class="card-bg" x="32" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+    <text x="48" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#f7768e">🧪 prototyping</text>
+    <text x="48" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">AI gateways · media pipelines · itch-scratchers</text>
+  </g>
 
-  <!-- Card 2 -->
-  <rect x="388" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
-  <text x="404" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#ff9e64">⚡ workflow</text>
-  <text x="404" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">prompt → ship → break → vibe-fix → repeat</text>
+  <!-- Card 2: workflow -->
+  <g class="card-group">
+    <rect class="card-bg" x="388" y="382" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+    <text x="404" y="403" font-family="'SF Mono',monospace" font-size="11" fill="#ff9e64">⚡ workflow</text>
+    <text x="404" y="421" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">prompt → ship → break → vibe-fix → repeat</text>
+  </g>
 
-  <!-- Card 3 -->
-  <rect x="32" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
-  <text x="48" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#7aa2f7">💬 ask me about</text>
-  <text x="48" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">"how did you build this in one night?"</text>
+  <!-- Card 3: ask me -->
+  <g class="card-group">
+    <rect class="card-bg" x="32" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+    <text x="48" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#7aa2f7">💬 ask me about</text>
+    <text x="48" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">"how did you build this in one night?"</text>
+  </g>
 
-  <!-- Card 4 -->
-  <rect x="388" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
-  <text x="404" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#9ece6a">📫 reach me</text>
-  <text x="404" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89">zhiduoxing18@163.com</text>
+  <!-- Card 4: reach me (clickable email) -->
+  <g class="card-group">
+    <rect class="card-bg" x="388" y="442" width="340" height="50" rx="8" fill="#16161e" stroke="#2a2d3a" stroke-width="1"/>
+    <text x="404" y="463" font-family="'SF Mono',monospace" font-size="11" fill="#9ece6a">📫 reach me</text>
+    <a href="mailto:zhiduoxing18@163.com"><text x="404" y="481" font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#565f89" class="proj">zhiduoxing18@163.com</text></a>
+  </g>
 
-  <!-- Blinking cursor at bottom prompt -->
-  <rect x="32" y="498" width="9" height="0" fill="none"/>
+  <!-- Blinking cursor at bottom -->
+  <rect class="cursor" x="32" y="498" width="9" height="14" fill="#c0caf5" rx="1"/>
 </svg>
