@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/mac-hero.svg" width="100%" alt="Terminal hero — whoami, role, projects, status" />
+<img src="https://raw.githubusercontent.com/StanlySGY/StanlySGY/main/mac-hero.svg" width="100%" alt="Terminal hero — whoami, role, status" />
 
 [![Followers](https://img.shields.io/github/followers/StanlySGY?style=for-the-badge&color=7aa2f7&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=followers)
 [![Stars](https://img.shields.io/github/stars/StanlySGY?style=for-the-badge&color=f7768e&logo=github&logoColor=white)](https://github.com/StanlySGY?tab=repositories)
@@ -8,8 +8,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=StanlySGY&style=for-the-badge&color=bb9af7&label=PROFILE%20VIEWS)
 
 </div>
-
----
 
 ## `$ ls ~/projects`
 
@@ -70,6 +68,14 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/WSL2-0a97b0?style=for-the-badge&logo=windows&logoColor=white" alt="WSL2" />
+</p>
 
 ## `$ git log --graph`
 
@@ -91,4 +97,10 @@
 <p align="center">
   <b>Let's build something that probably shouldn't work.</b><br/>
   <i>Vibing my way through too many ideas and very little sleep. 🎧⚡</i>
+</p>
+
+<p align="center">
+  <a href="mailto:zhiduoxing18@163.com"><img src="https://img.shields.io/badge/Email-zhiduoxing18%40163.com-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/StanlySGY?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" /></a>
+  <a href="https://stanlysgy.github.io/ComposeOps/"><img src="https://img.shields.io/badge/Try_Live_Demo-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a>
 </p>
