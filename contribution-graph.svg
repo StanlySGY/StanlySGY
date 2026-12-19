@@ -1,0 +1,579 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="100%">
+  <defs>
+    <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/></filter>
+    <linearGradient id="bar-g" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .panel{opacity:0;animation:fadeUp .5s ease-out forwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .cell{opacity:0;animation:cellPop .25s ease-out forwards}
+    @keyframes cellPop{from{opacity:0;transform:scale(0)}70%{transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
+    .bar{transform-origin:bottom;animation:barGrow .5s ease-out forwards;transform:scaleY(0)}
+    @keyframes barGrow{to{transform:scaleY(1)}}
+    .cell:hover,.bar-r:hover rect{filter:brightness(1.4);cursor:pointer}
+    .lbl{font-family:'SF Mono','Fira Code',monospace;font-size:10;fill:#565f89}
+    @media(prefers-reduced-motion:reduce){.panel,.cell,.bar{animation:none!important;opacity:1!important;transform:none!important}}
+  </style>
+  <g class="panel">
+    <rect x="4" y="4" width="752" height="332" rx="12" fill="#1a1b26" filter="url(#sh)"/>
+    <rect x="4" y="4" width="752" height="332" rx="12" fill="none" stroke="#2a2d3a" stroke-width="1"/>
+    <text font-family="'SF Mono','Fira Code',monospace" font-size="13" x="24" y="30">
+      <tspan fill="#7aa2f7">$</tspan><tspan fill="#c0caf5"> git log --graph --oneline --stat  </tspan><tspan fill="#565f89">// 953 contributions in the last year</tspan>
+    </text>
+    <text class="lbl" x="68" y="52">Jan</text>
+    <text class="lbl" x="116" y="52">Feb</text>
+    <text class="lbl" x="164" y="52">Mar</text>
+    <text class="lbl" x="224" y="52">Apr</text>
+    <text class="lbl" x="272" y="52">May</text>
+    <text class="lbl" x="332" y="52">Jun</text>
+    <text class="lbl" x="380" y="52">Jul</text>
+    <text class="lbl" x="428" y="52">Aug</text>
+    <text class="lbl" x="488" y="52">Sep</text>
+    <text class="lbl" x="536" y="52">Oct</text>
+    <text class="lbl" x="596" y="52">Nov</text>
+    <text class="lbl" x="644" y="52">Dec</text>
+    <text class="lbl" x="24" y="66">Mon</text>
+    <text class="lbl" x="24" y="90">Wed</text>
+    <text class="lbl" x="24" y="114">Fri</text>
+    <g transform="translate(68,58)">
+      <rect class="cell" style="animation-delay:0.062s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.074s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.086s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.098s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.110s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.122s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.134s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(80,58)">
+      <rect class="cell" style="animation-delay:0.146s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.158s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.170s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.182s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.194s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.206s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.218s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(92,58)">
+      <rect class="cell" style="animation-delay:0.230s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.242s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.254s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.266s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.278s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.290s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.302s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(104,58)">
+      <rect class="cell" style="animation-delay:0.314s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.326s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.338s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.350s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.362s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.374s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.386s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(116,58)">
+      <rect class="cell" style="animation-delay:0.398s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.410s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.422s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.434s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.446s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:0.458s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:0.470s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(128,58)">
+      <rect class="cell" style="animation-delay:0.482s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:0.494s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.506s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.518s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.530s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.542s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.554s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(140,58)">
+      <rect class="cell" style="animation-delay:0.566s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.578s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.590s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.602s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.614s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.626s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.638s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(152,58)">
+      <rect class="cell" style="animation-delay:0.650s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.662s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.674s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.686s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.698s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.710s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.722s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(164,58)">
+      <rect class="cell" style="animation-delay:0.734s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.746s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.758s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.770s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.782s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.794s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.806s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(176,58)">
+      <rect class="cell" style="animation-delay:0.818s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.830s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.842s" y="24" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:0.854s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.866s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.878s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.890s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(188,58)">
+      <rect class="cell" style="animation-delay:0.902s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.914s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.926s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.938s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.950s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.962s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:0.974s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(200,58)">
+      <rect class="cell" style="animation-delay:0.986s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:0.998s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.010s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.022s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.034s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.046s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:1.058s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(212,58)">
+      <rect class="cell" style="animation-delay:1.070s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.082s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.094s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.106s" y="36" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:1.118s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.130s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.142s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(224,58)">
+      <rect class="cell" style="animation-delay:1.154s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.166s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.178s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.190s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.202s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.214s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.226s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(236,58)">
+      <rect class="cell" style="animation-delay:1.238s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.250s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.262s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.274s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.286s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.298s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.310s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(248,58)">
+      <rect class="cell" style="animation-delay:1.322s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.334s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.346s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.358s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.370s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.382s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.394s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(260,58)">
+      <rect class="cell" style="animation-delay:1.406s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.418s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.430s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.442s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.454s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.466s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.478s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(272,58)">
+      <rect class="cell" style="animation-delay:1.490s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.502s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.514s" y="24" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:1.526s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.538s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.550s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.562s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(284,58)">
+      <rect class="cell" style="animation-delay:1.574s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.586s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.598s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.610s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.622s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.634s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.646s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(296,58)">
+      <rect class="cell" style="animation-delay:1.658s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.670s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.682s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.694s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.706s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:1.718s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.730s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(308,58)">
+      <rect class="cell" style="animation-delay:1.742s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.754s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.766s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.778s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.790s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.802s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.814s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(320,58)">
+      <rect class="cell" style="animation-delay:1.826s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.838s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.850s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.862s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.874s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.886s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.898s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(332,58)">
+      <rect class="cell" style="animation-delay:1.910s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.922s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.934s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:1.946s" y="36" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:1.958s" y="48" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:1.970s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:1.982s" y="72" width="10" height="10" rx="2" fill="#006d32"/>
+    </g>
+    <g transform="translate(344,58)">
+      <rect class="cell" style="animation-delay:1.994s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.006s" y="12" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:2.018s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:2.030s" y="36" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:2.042s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.054s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:2.066s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(356,58)">
+      <rect class="cell" style="animation-delay:2.078s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.090s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.102s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:2.114s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.126s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.138s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.150s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(368,58)">
+      <rect class="cell" style="animation-delay:2.162s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.174s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.186s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.198s" y="36" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.210s" y="48" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:2.222s" y="60" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:2.234s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(380,58)">
+      <rect class="cell" style="animation-delay:2.246s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.258s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.270s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.282s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.294s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.306s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.318s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(392,58)">
+      <rect class="cell" style="animation-delay:2.330s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.342s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.354s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.366s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.378s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.390s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.402s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(404,58)">
+      <rect class="cell" style="animation-delay:2.414s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.426s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.438s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.450s" y="36" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.462s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.474s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.486s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(416,58)">
+      <rect class="cell" style="animation-delay:2.498s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.510s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.522s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.534s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.546s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.558s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.570s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(428,58)">
+      <rect class="cell" style="animation-delay:2.582s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.594s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.606s" y="24" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.618s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:2.630s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.642s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.654s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(440,58)">
+      <rect class="cell" style="animation-delay:2.666s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.678s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.690s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.702s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.714s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.726s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.738s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(452,58)">
+      <rect class="cell" style="animation-delay:2.750s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.762s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.774s" y="24" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:2.786s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.798s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.810s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.822s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(464,58)">
+      <rect class="cell" style="animation-delay:2.834s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.846s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.858s" y="24" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.870s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.882s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.894s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.906s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(476,58)">
+      <rect class="cell" style="animation-delay:2.918s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.930s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.942s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:2.954s" y="36" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:2.966s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:2.978s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:2.990s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(488,58)">
+      <rect class="cell" style="animation-delay:3.002s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.014s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.026s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.038s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.050s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.062s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.074s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(500,58)">
+      <rect class="cell" style="animation-delay:3.086s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.098s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.110s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.122s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.134s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.146s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.158s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(512,58)">
+      <rect class="cell" style="animation-delay:3.170s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.182s" y="12" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.194s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.206s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.218s" y="48" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.230s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.242s" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+    </g>
+    <g transform="translate(524,58)">
+      <rect class="cell" style="animation-delay:3.254s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.266s" y="12" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.278s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.290s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.302s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.314s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.326s" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+    </g>
+    <g transform="translate(536,58)">
+      <rect class="cell" style="animation-delay:3.338s" y="0" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.350s" y="12" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.362s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.374s" y="36" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.386s" y="48" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.398s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.410s" y="72" width="10" height="10" rx="2" fill="#26a641"/>
+    </g>
+    <g transform="translate(548,58)">
+      <rect class="cell" style="animation-delay:3.422s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.434s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.446s" y="24" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.458s" y="36" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.470s" y="48" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.482s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.494s" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+    </g>
+    <g transform="translate(560,58)">
+      <rect class="cell" style="animation-delay:3.506s" y="0" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.518s" y="12" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.530s" y="24" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.542s" y="36" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.554s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.566s" y="60" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.578s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(572,58)">
+      <rect class="cell" style="animation-delay:3.590s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.602s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.614s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.626s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.638s" y="48" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.650s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.662s" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+    </g>
+    <g transform="translate(584,58)">
+      <rect class="cell" style="animation-delay:3.674s" y="0" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.686s" y="12" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.698s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.710s" y="36" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.722s" y="48" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.734s" y="60" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.746s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(596,58)">
+      <rect class="cell" style="animation-delay:3.758s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.770s" y="12" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.782s" y="24" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.794s" y="36" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.806s" y="48" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.818s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.830s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(608,58)">
+      <rect class="cell" style="animation-delay:3.842s" y="0" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.854s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:3.866s" y="24" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.878s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.890s" y="48" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:3.902s" y="60" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.914s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(620,58)">
+      <rect class="cell" style="animation-delay:3.926s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.938s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:3.950s" y="24" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.962s" y="36" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.974s" y="48" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:3.986s" y="60" width="10" height="10" rx="2" fill="#26a641"/>
+      <rect class="cell" style="animation-delay:3.998s" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+    </g>
+    <g transform="translate(632,58)">
+      <rect class="cell" style="animation-delay:4.010s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.022s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.034s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.046s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.058s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.070s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.082s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(644,58)">
+      <rect class="cell" style="animation-delay:4.094s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.106s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.118s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.130s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.142s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.154s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.166s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(656,58)">
+      <rect class="cell" style="animation-delay:4.178s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.190s" y="12" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.202s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.214s" y="36" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:4.226s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.238s" y="60" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.250s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(668,58)">
+      <rect class="cell" style="animation-delay:4.262s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.274s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.286s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.298s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.310s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.322s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.334s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <g transform="translate(680,58)">
+      <rect class="cell" style="animation-delay:4.346s" y="0" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.358s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.370s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.382s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.394s" y="48" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.406s" y="60" width="10" height="10" rx="2" fill="#39d353"/>
+      <rect class="cell" style="animation-delay:4.418s" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+    </g>
+    <g transform="translate(692,58)">
+      <rect class="cell" style="animation-delay:4.430s" y="0" width="10" height="10" rx="2" fill="#006d32"/>
+      <rect class="cell" style="animation-delay:4.442s" y="12" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.454s" y="24" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.466s" y="36" width="10" height="10" rx="2" fill="#16161e"/>
+      <rect class="cell" style="animation-delay:4.478s" y="48" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.490s" y="60" width="10" height="10" rx="2" fill="#0e4429"/>
+      <rect class="cell" style="animation-delay:4.502s" y="72" width="10" height="10" rx="2" fill="#16161e"/>
+    </g>
+    <line x1="24" y1="162" x2="736" y2="162" stroke="#2a2d3a" stroke-width="1"/>
+    <text class="lbl" x="24" y="174">Monthly commits</text>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:0.80s" x="24.0" y="235" width="36" height="3" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="42.0" y="252" text-anchor="middle">Jan</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:0.86s" x="85.45454545454545" y="235" width="36" height="3" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="103.45454545454545" y="252" text-anchor="middle">Feb</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:0.92s" x="146.9090909090909" y="235" width="36" height="3" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="164.9090909090909" y="252" text-anchor="middle">Mar</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:0.98s" x="208.36363636363637" y="235" width="36" height="3" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="226.36363636363637" y="252" text-anchor="middle">Apr</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.04s" x="269.8181818181818" y="208" width="36" height="30" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="287.8181818181818" y="252" text-anchor="middle">May</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.10s" x="331.27272727272725" y="233" width="36" height="5" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="349.27272727272725" y="252" text-anchor="middle">Jun</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.16s" x="392.72727272727275" y="234" width="36" height="4" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="410.72727272727275" y="252" text-anchor="middle">Jul</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.22s" x="454.1818181818182" y="207" width="36" height="31" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="472.1818181818182" y="252" text-anchor="middle">Aug</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.28s" x="515.6363636363636" y="195" width="36" height="43" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="533.6363636363636" y="252" text-anchor="middle">Sep</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.34s" x="577.0909090909091" y="178" width="36" height="60" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="595.0909090909091" y="252" text-anchor="middle">Oct</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.40s" x="638.5454545454545" y="215" width="36" height="23" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="656.5454545454545" y="252" text-anchor="middle">Nov</text>
+    </g>
+    <g class="bar-r">
+      <rect class="bar" style="animation-delay:1.46s" x="700.0" y="227" width="36" height="11" rx="3" fill="url(#bar-g)" opacity="0.85"/>
+      <text class="lbl" x="718.0" y="252" text-anchor="middle">Dec</text>
+    </g>
+    <text class="lbl" x="580" y="316">Less</text>
+    <rect x="616" y="307" width="10" height="10" rx="2" fill="#16161e"/>
+    <rect x="630" y="307" width="10" height="10" rx="2" fill="#0e4429"/>
+    <rect x="644" y="307" width="10" height="10" rx="2" fill="#006d32"/>
+    <rect x="658" y="307" width="10" height="10" rx="2" fill="#26a641"/>
+    <rect x="672" y="307" width="10" height="10" rx="2" fill="#39d353"/>
+    <text class="lbl" x="686" y="316">More</text>
+    <rect x="24" y="312" width="8" height="12" fill="#c0caf5" rx="1">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
