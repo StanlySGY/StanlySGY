@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="100%">
+  <defs>
+    <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/></filter>
+    <linearGradient id="shine4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#bb9af7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="55%" stop-color="#bb9af7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1.5 0" to="2.5 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card{animation:slideIn .6s ease-out forwards;opacity:0}
+    @keyframes slideIn{from{opacity:0;transform:translateY(30px)}60%{transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+    .hover-glow{transition:filter .3s,stroke .3s}
+    g:hover .hover-glow{filter:url(#sh);stroke:#bb9af7;stroke-width:1.5}
+    @media(prefers-reduced-motion:reduce){.card{animation:none!important;opacity:1!important}}
+  </style>
+  <g class="card" style="animation-delay:.45s">
+    <rect class="hover-glow" x="4" y="4" width="352" height="192" rx="12" fill="#1a1b26" stroke="#2a2d3a" stroke-width="1" filter="url(#sh)"/>
+    <rect x="4" y="4" width="352" height="192" rx="12" fill="url(#shine4)" opacity="0.6"/>
+
+    <text x="20" y="36" font-size="22">🔑</text>
+    <text x="50" y="36" font-family="-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="bold" fill="#bb9af7">axonhub</text>
+
+    <text x="260" y="36" font-family="'SF Mono',monospace" font-size="13" fill="#e0af68">★</text>
+    <text x="256" y="36" font-family="'SF Mono',monospace" font-size="13" fill="#c0caf5">1</text>
+
+    <text font-family="-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#a9b1d6">
+      <tspan x="20" y="80">One unified API for all your models —</tspan>
+      <tspan x="20" y="96">OpenAI / Anthropic / Gemini compatible.</tspan>
+    </text>
+
+    <text x="20" y="126" font-family="-apple-system,'Segoe UI',sans-serif" font-size="11" font-style="italic" fill="#565f89">(built because switching between model APIs was killing my vibe)</text>
+
+    <text x="20" y="160" font-family="'SF Mono',monospace" font-size="12">
+      <tspan fill="#bb9af7" class="proj" style="cursor:pointer">Code</tspan>
+    </text>
+
+    <rect x="4" y="188" width="352" height="8" rx="0" fill="#bb9af7" opacity="0.15"/>
+    <rect x="4" y="192" width="352" height="4" rx="0 0 12 12" fill="#bb9af7" opacity="0.3"/>
+  </g>
+</svg>
